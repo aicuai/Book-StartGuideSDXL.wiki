@@ -1,1 +1,2 @@
-Welcome to the Book-StartGuideSDXL wiki!
+画像生成AI　Stable Diffusion スタートガイド
+
